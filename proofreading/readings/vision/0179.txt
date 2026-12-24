@@ -1,0 +1,43 @@
+SENSE-PERCEPTION AND MATTER I63
+about pervasion by a colour would be of the form :
+"The determinate shade r, inheres in the place s from
+the place s, at the time t"
+. And this is perfectly
+compatible with: "The determinate shade Yz inheres
+in the place s from the place szat the time t"
+. What
+wouldbe inconsistent with the first proposition is the
+proposition : " The determinate shade rą inheres in the
+place s from the place s, at the time t"
+• But there is
+no reason to suppose that this complication ever arises,
+so it need not trouble us.
+It would now be perfectly easy to define a meaning
+for the phrase "s is red" without reference to any other
+particular place. We might, e.g., define "s is red"
+to mean "From every place some shade of red inheres
+in s". This is no doubt only a first approximation to
+a satisfactory definition. For "every place" we should
+certainly haveto substitute "every place that fulfils
+such and such conditions"
+• But the general principle
+of the definition is obvious enough, and I do not think
+that there would be much difficulty in mentioning the
+conditions. The full statement would not, I think,
+differ very much from the following:—"s is physically
+red" means "From every place which is physically
+occupied by a normal human brain and nervous system
+in a normal condition and is near enough to s some
+shade of red sensibly inheres in s." The first condition
+is put in to deal with colour-blind men and men drugged
+with santonin ; the second is put in to cut out complica-
+tions about coloured spectacles, and so on.
+The essence of the theory, so far as we have gone,
+is this: We must distinguish between the "sensible"
+and the "physical" inherence of a colour in a place.
+The former is the fundamental and indefinable relation ;
+and it is irreducibly triadic, involving an essential
+reference to the pervading shade of colour, the pervaded
+region, and the region of projection. The latter is a
+two-term relation ; but it is not ultimate, for it is defin-
+able in terms of the former. And the definition is of the

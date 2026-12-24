@@ -1,0 +1,37 @@
+444
+THE UNCONSCIOUS
+experience. A person who holds the realistic view that,
+in all memory-situations, there is direct acquaintance
+with the actual past event remembered would have to
+regard the existence of the past event as an indepen-
+dently necessary condition of the occurrence of the
+memory-experience. In order to deal with these possi-
+bilities it is necessary to distinguish between the
+"causal" and the "epistemological" conditions of a
+macroscopically mnemic event. The causal conditions
+of a memory-experience are those which would make this
+kind of situation arise at a certain moment provided that
+a suitable object exists to be its objective constituent.
+The existence of such an object, ready to be the objective
+constituent of the situation if it arises, is what I mean
+by the "epistemological condition" of the event. We
+can now consider the attitude which various possible
+theories would take up towards a macroscopically
+mnemic event, such as a memory-experience.
+(i) The ordinary form of the trace-theory would hold
+that both the causal and the epistemological conditions
+of a memory-situation are non-mnemic when we consider
+microscopic events and objects. Let us illustrate this,
+and the alternative theories, by diagrams. Let us re-
+present momentary events by dots, memory-images by
+circles, persistent traces by crosses, the causal relation
+by a full arrow, and the cognitive relation by a dotted
+arrow. Then the ordinary trace-theory of memory is
+represented by the diagram below.
+m
+*
+*
+*
+t
+Here e, a past event, produces a trace t which persists.
+In course of time a stimulus s excites this trace and

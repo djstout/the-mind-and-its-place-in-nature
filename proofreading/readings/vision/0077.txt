@@ -1,0 +1,41 @@
+MECHANISM AND ITS ALTERNATIVES 63
+combinations with anything but Hydrogen would give
+us the least reason to suppose that it would combine
+with Hydrogen at all. Nothing that we know about
+Hydrogen by itself or in its combinations with anything
+but Oxygen would give us the least reason to expect
+that it would combine with Oxygen at all. And most
+of the chemical and physical properties of water have no
+known connexion, either quantitative or qualitative,
+with those of Oxygen and Hydrogen. Here we have a
+clear instance of a case where, so far as we can tell, the
+properties of a whole composed of two constituents
+could not have been predicted from a knowledge of the
+properties of these constituents taken separately, or
+from this combined with a knowledge of the properties
+of other wholes which contain these constituents.
+Let us sum up the conclusions which may be reached
+from these examples before going further.
+It is clear
+that in no case could the behaviour of a whole composed
+of certain constituents be predicted merely from a
+knowledge of the properties of these constituents, taken
+separately, and of their proportions and arrangements
+in the particular complex under consideration. When-
+ever this seems to be possible it is because we are using
+asuppressed premise which is so familiar that it has
+escaped our notice.
+The suppressed premise is the
+fact that we have examined other complexes in the past
+and have noted their behaviour; that we have found a
+general law connecting the behaviour of these wholes
+with that which their constituents would show in
+isolation ; and that we are assuming that this law of
+composition will hold also of the particular complex
+whole at present under consideration. For purely
+dynamical transactions this assumption is pretty well
+justified, because we have found a simple law of com-
+position and have verified it very fully for wholes of
+very different composition, complexity, and internal
+structure. It is therefore not particularly rash to expect
+to predict the dynamical behaviour of any material

@@ -1,0 +1,41 @@
+2IO MIND'S KNOWLEDGE OF EXISTENTS
+propositions : "This is a red round patch in a visual
+field" and "This red round patch in a visual field is
+intuitively apprehended by so-and-so". Even if as a
+matter of fact there are no such objects which are not
+intuitively apprehended by someone, it seems to me to
+be perfectly certain that it is logically possible that there
+might have been. (I have argued earlier in the chapter
+that it is also causally possible, but it is not necessary
+for our present purpose that this should be so.) Since
+it is logically possible that the same sensum should
+sometimes be intuitively apprehended and sometimes
+not, or that it should sometimes be intuitively ap-
+prehendedby A andnot byB and at other times by B
+and not by A, it seems plain that the characteristic
+of being "intuitively apprehended" is a relational
+characteristic; i.e., that it consists in the establishment
+of a certain asymmetrical relation R between the sensum
+and something else. The question is: " What is this
+relation, and what is this something else?" A theory
+has been put forward by the persons who call themselves
+"New Realists"
+, which would provide asimple
+answer to this question if it could be accepted. It has
+also been suggested by Mr Russell, and is therefore
+worth a degree of attention which it might not otherwise
+have deserved.
+So far as I can understand the theory it comes
+roughly to this. All the visual sensa of which it would
+be true to say that A intuitively apprehends them
+belong to a certain visual field.
+And of all sensa
+which belong to this visual field it would be true to say
+that A intuitively apprehends them. Hence the two
+properties of "being intuitively apprehended by A"
+and "belonging to a certain visual field" are logically
+equivalent. Moreover, the relation of a sensum to a
+sense-field is asymmetrical. It is then suggested that
+really we have not two different though logically
+equivalent properties, but a single property with two
+different names. To say that " The visual sensum s is

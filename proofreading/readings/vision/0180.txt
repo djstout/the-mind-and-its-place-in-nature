@@ -1,0 +1,40 @@
+164 MIND'S KNOWLEDGE OF EXISTENTS
+following kind: "R inheres physically in s" means
+"From every place sn, which fulfils certain conditions
+C, some determinate form rn of the determinable R
+sensibly inheres in s". With these definitions we
+could perfectly well maintain the common-sense view
+that a physical object cannot have two different colours
+at once, and yet admit that it does have different colours
+at once.
+We should simply need to clear up the
+ambiguities of our statements. The truth will be (I)
+that two different colours cannot sensibly inhere in the
+same place from the same place at once; (2) that two
+different colours cannot physically inhere in the same
+place at once; but (3) that different colours or different
+shades of the same colour can sensibly inhere in the same
+place from different places at once. Perhaps I ought to
+say a word or two in further explanation of the second
+of these propositions. To say that the same place was
+at once physically red and physically green would be to
+say that from every one of a certain set of places this
+place was sensibly pervaded by some shade of red, and
+that from every one of the same set of places it is at the
+same time sensibly pervaded by some shade of green.
+This, I suppose, would be admitted to be impossible.
+But it does not cover all that we mean when we say
+that the same place could not at once be physically
+pervaded by two different colours. Under this head we
+should also include, e.g., two different shades of red as
+well as two different colours, such as red and green.
+This, however, raises no insuperable difficulty. We
+have defined the physical colour of a place in terms of
+the colour under which all the determinate shades which
+sensibly inhere in it from a certain set of places fall.
+It would be quite easy to define its physical shade in a
+similar way. We should say that a certain place was
+physically pervaded by purple if and only if all the
+shades which sensibly inhere in it from places which
+fulfil the required conditions fell within certain limits.
+If we were prepared to saythat this place is physically

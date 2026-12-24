@@ -1,0 +1,39 @@
+TRACES AND DISPOSITIONS 447
+different parts in determining the event of unfastening
+the lock. {a) The lock was originally made ; then
+someone took a wax model of it ; and then someone
+cut a key from this model to fit the lock, and this key
+is used from time to time to unfasten the lock. (Those
+of my readers who are either professional burglars or
+fellows of colleges with aweakness for losingtheir fellow's-
+keys will be familiar with the causal sequence which I
+have been describing.) This corresponds to the original
+event as an immediate causal condition of the trace and
+a remote causal condition of the memory, (d) The act
+of undoing the lock with the key cannot occur unless
+the lock exists in its original form to put the key into.
+This corresponds to the original event as an independ-
+ently necessary epistemological condition of the memory.
+" Temporal Separation'''' and ^^ Immediate Precedence'".
+There is one other notion which is involved in our
+definitions of mnemic and non-mnemic events, which
+needs to be cleared up. Real events are not momentary,
+but have a finite duration ; i.e. they are like lines and
+not like points. This implies that *' momentary events "
+are not literally constituents of finite events, as short
+events are of longer ones that overlap them. They are
+complicated functions of finite events, and have to be
+defined by Extensive Abstraction in the way which
+Whitehead has shown us. Again, the time-series is
+supposed to be continuous ; and this implies that, when
+we " analyse" finite events into " momentary events",
+no two of these momentary events will be next to each
+other, as two successive railings of a fence are. When
+we say that all the independently necessary conditions
+of an event are contained in the state of affairs which
+immediately precedes it, we seem to imply {a) that all
+these conditions are '* momentary ", {b) that they all
+belong to the same moment, and {c) that this moment
+" immediately precedes " the moment at which the event
+begins. These statements are all Pickwickian, and we
+must now interpret them.

@@ -1,0 +1,40 @@
+ETHICAL ARGUMENTS FOR SURVIVAL 489
+of the two forms : " If anything had the ethical charac-
+teristic E it would have the non -ethical characteristic
+N," or "If anything had the non-ethical characteristic
+i it would have the ethical characteristic E." Any
+ethical argument with a factual conclusion must contain
+a mixed ethical premise of the first kind in order to be
+logically valid.
+We can now go a step further. The mixed ethical
+premise is essentially hypothetical. The conclusion is
+categorical. It follows that one premise must be
+categorical, if the argument is to be logically valid.
+And it is plain that the categorical premise must be of
+the form: "Something does have the ethical charac-
+teristic E". We can then conclude that something
+does have the non-ethical characteristic N. I have now
+stated what Mr Johnson would call the "constitutive
+conditions" for the validity of such arguments. We
+must now consider what he would call the "epistemic
+conditions". If the argument is not to be circular we
+must be able to know (a) that if anything had E it would
+have N, and (6) that something has E, without having
+to know beforehand that something has N.
+We may divide up ethical arguments on two different
+principles, thus getting four different kinds of ethical
+argument which might possibly be valid. (i) The
+ethical characteristic under consideration
+mightbe
+"good", or it might be "right" or "duty". (ii) The
+factual premise might take the form "Something has
+E" or the more determinate form "This has E". E.g.,
+it might take the form "Some actions are right" or
+"This action is right". Of course the latter entails the
+former. But it is plain that the argument is stronger if
+it only has to use the milder premise. We might be
+pretty certain that some actions which have been per-
+formed have been right, but doubtful whether any
+particular action which was brought to our notice was
+right.
+This seems to me to be about as much as we can say

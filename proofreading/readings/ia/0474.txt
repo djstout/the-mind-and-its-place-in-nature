@@ -1,0 +1,34 @@
+448 THE UNCONSCIOUS
+Let us represent the event e, which is to be the effect,
+by a short line be. Let the various conditions which
+are severally necessary and jointly sufficient to produce
+e be contained in various earlier slices of the world's
+history. These may be represented by a number of
+lines ab^ a'b, a"b, which all end at b the beginning of e.
+Thus —
+Now take short slices along ba, ba, and ba" ; e.g., bx,
+bx, and bx". Suppose we find that, no matter how
+short we make these stretches, they still contain all
+the independently necessary conditions of e. Then we
+can sum this up by saying that all the conditions of e
+are "momentary" and that they all "immediately
+precede ^."
+If we did not find this to be true, several alternatives
+would be possible, (i) We might find that all the
+independently necessary conditions of e were momentary,
+but that they did not all immediately precede e. For
+instance, we might find that the stretch bx fails to
+contain a certain necessary condition of e, but that the
+stretch x^ contains this missing condition, no matter
+how near ^ be to x. Then we could say that e has a
+momentary condition which is separated from it by the
+time-gap bx. (ii) We might find that some of e's
+conditions are neither momentary nor immediately
+precedent to e. For instance, it may be that if x^ be
+made too short it will fail to contain a certain necessary
+condition of e. There may in fact be certain character-
+istics which determine by their occurrence the occurrence
+of ^, and need a certain minimum stretch of duration to
+inhere in. E.g., if e were partly determined by a certain
+characteristic rate of vibration, it would seem that this
+could not inhere in a smaller duration than that taken

@@ -1,0 +1,39 @@
+62 MIND AND ITS PLACE IN NATURE
+two taps came from the same pipe, less would flow from
+each when both were turned on together than when
+each was turned on separately; i.e., the separate factors
+do not behave together as they would have behaved in
+isolation. Again, if one tap delivered hot water and
+the other cold water, the simple assumption about com-
+position would break down although the separate factors
+continued to obey the same laws as they had followed
+when acting in isolation. For there would be a change
+of volume on mixture of the hot and cold water.
+Next let us consider the case of two forces acting
+on a particle at an angle to each other. We find by
+experiment that the actual motion of the body is the
+vector-sum of the motions which it would have had if
+each had been acting separately. There is not the least
+possibility of deducing this law of composition from the
+laws of each force taken separately. There is one other
+fact worth mentioning here. As Mr Russell pointed
+out long ago, a vector-sum is not a sum in the ordinary
+sense ofthe word. We cannotstrictly saythat each
+force is doing what it would have done if it had been
+alone, and that the result of their joint action is the sum
+of the results of their separate actions. A velocity of
+5 miles an hour in a certain direction does not literally
+contain as parts a velocity of 3 miles an hour in a certain
+other direction and a velocity of 4 miles an hour in a
+direction at right angles to this. All that we can say
+is that the effect of several forces acting together is a
+fairly simple mathematical function of the purely hypo-
+thetical effects which each would have had if it had
+acted by itself, and that this function reduces to an
+algebraical sum in the particular case where all the
+forces are in the same line.
+We will now pass to the case of chemical composition.
+Oxygen has certain properties and Hydrogen has
+certain other properties. They combine to form water,
+and the proportions in which they do this are fixed.
+Nothing that we know about Oxygen by itself or in its

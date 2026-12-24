@@ -1,0 +1,39 @@
+382 THE UNCONSCIOUS
+regress in this assertion. But, suppose that the two
+names stand for different relations. Suppose I own a
+certain state s, and that I have simultaneous undis-
+criminating awareness of s. This awareness of s will
+also be a state which is owned by me. And, if I must
+have simultaneous undiscriminating awareness of evety
+mental event that I own, I must have it of this state
+too. We should thus be launched on an infinite regress
+of awarenesses of awarenesses of awarenesses of ... .
+So, unless we take "literal ownership" and "simul-
+taneous undiscriminating awareness " to be simply two
+names for the same relation, or else modify the proposi-
+tion which we are investigating, we can be sure that
+this proposition involves an infinite multiplication of
+states of mind. I do not maintain that such an infinite
+series of mental states belonging to a single mind
+involves any contradiction. But there is not the faintest
+reason to believe that it is a fact ; and it certainly would
+be undesirable to accept a proposition which has this
+implication, unless there were the strongest grounds
+for doing so.
+It is of course quite easy to modify the proposition
+which we are considering, so that it shall not entail
+the existence of an infinite series of contemporary mental
+states belonging to the same mind. We can begin by
+distinguishing " orders " of mental events. We might
+call my awareness of the drawer a state of the first order ;
+my simultaneous undiscriminating awareness of my
+awareness of the drawer a state of the second order ;
+and so on. And we might put the proposition into the
+milder form that I have simultaneous undiscriminating
+awareness of every mental event which I own, provided
+that its order does not exceed some finite number n.
+The state of n+ \th order, which is my awareness of a
+state of nth order, would then be owned by me but
+would not be an object of simultaneous undiscrimin-
+ating awareness to me. In particular it might be that
+I necessarily have simultaneous undiscriminating aware-

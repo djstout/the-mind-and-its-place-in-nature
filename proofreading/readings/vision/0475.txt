@@ -1,0 +1,41 @@
+TRACES AND DISPOSITIONS
+449
+by one complete period of the vibration. (iii) It might
+happen that, whilst some of è's conditions are not
+momentary, yet the non-momentary conditions are con-
+tinuous in time with e. This would mean, e.g., that
+one of the necessary conditions of e is the pervasion of
+a certain finite stretch such as bx by a certain non-
+uniform characteristic, but that this stretch ends at the
+same moment as e begins.
+We can now give a more accurate definition of non-
+mnemic and of mnemic events. A non-mnemic event
+would be one whose " momentary" conditions (if it has
+any) all "immediately precede" it, and whose non-
+momentary conditions (if it has any) are all continuous
+with it. A mnemic event would be one which has at
+least one independently necessary condition which is
+separated from it by a finite gap in time. It does not
+follow that this gap may not also contain conditions
+which are necessary for e's occurrence; the point is that
+they are not sufficient without the condition which pre-
+cedes the gap. We must also recognise the theoretical
+possibility that a remote condition of an event might be
+both an independently and a dependently necessary
+condition of it. Suppose, e.g., that a "momentary"
+event at x determines the filling of the stretch xb, and
+that e is a function both of this event and of the filling
+of xb. Then this remote event will be an independently
+necessary condition of e; but it will also be a de-
+pendently necessary condition of e, in so far as it
+determines the filling of xb which in turn partially
+determines e.
+The important point for us to notice is that what is
+characteristic of mnemic causation is the time-gap between
+an event and some of its independently necessary condi-
+tions. The question whether the conditions are or are
+not " momentary" is not the distinguishing mark. And
+the question whether this time-gap does or does not
+contain other necessary conditions is not relevant, so
+long as it does not contain all the independently neces-
+2 F

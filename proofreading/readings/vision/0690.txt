@@ -1,0 +1,40 @@
+658 UNITY OF MIND ANDOF NATURE
+of the whole history of s up to and including y is greater
+than the value of the whole history of s up to and in-
+cluding x. And (b) if x be any state of s then there is
+no state y of s which succeeds x and is such that the
+value of the whole history of s up to and including y is
+less than the value of the whole history of s up to and
+including x.
+This would of course leave it possible that some later
+patches of the history of s are worse than some earlier
+patches of its history. I think it would even leave it
+possible that some later patches of the history of s are
+worse than all the earlier patches of its history. Suppose
+that Ax is the history of s up to and including x. And
+suppose that xB is a patch of the history of s which
+immediately succeeds Ax. Suppose further that xB is
+worse than Ax and than every slice of Ax. It is never-
+theless theoretically possible that the whole AB, com-
+posed of Ax and xB, should be no worsethan Ax. For
+the value of a whole is not in general the algebraic sum
+of the values of its parts. E.g., Ax might be an early
+life of continual sin, and xB might be the appropriate
+amount of regret in the mind of the sinner for this par-
+ticular kind and amount of sin. Then I should say that
+AB is better than Ax. And yet xB might be worse
+than Ax.
+The pain without the sin might have a
+greater disvalue than the sin without the pain. It is
+certainly arguable that sin without sorrow may be less
+bad than thatstate of sorrow for purely imaginary sins
+which occurs in religious melancholia.
+Now it is sometimes objected by philosophers to the
+notion of perpetual progress that it places the whole
+value of a thing in a last state which, by hypothesis,
+can never be reached. If the notion involved this it
+would no doubt be self-stultifying. But we have just
+seen that it involves nothing of the kind. Hence this
+objection is quite irrelevant. And I think we may
+safely conclude that there is no purely logical objection
+to the notion of perpetual progress.

@@ -1,0 +1,40 @@
+MECHANISM AND ITS ALTERNATIVES 65
+the properties of silver-chloride with those of silver and
+of chlorine and with the structure of the compound is,
+so far as we know, an unique and ultimate law. By this
+I mean (a) that it is not a special case which arises
+through substituting certain determinate values for
+determinable variables in a general law which connects
+the properties of any chemical compound with those of
+its separate elements and with its structure. And (b)
+that it is not a special case which arises by combining
+two more general laws, one of which connects the
+properties of any silver-compound with those of
+elementary silver, whilst the other connects the
+properties of any chlorine-compound with those of
+elementary chlorine. So far as we know there are no
+such laws. It is (c) a law which could have been dis-
+covered only by studying samples of silver-chloride
+itself, and which can be extended inductively only to
+other samples of the same substance.
+We may contrast this state of affairs with that which
+exists where a mechanistic explanation is possible. In
+order to predict the behaviour of a clock a man need
+never have seen a clock in his life. Provided he is
+told how it is constructed, and that he has learnt from
+the study of other material systems the general rules
+about motion and about the mechanical properties of
+springs and of rigid bodies, he can foretell exactly how
+a system constructed like a clock must behave.
+The situation with which we are faced in chemistry,
+whichseems to offer the most plausible example of
+emergent behaviour, may be described in two alternative
+ways. These may be theoretically different, but in
+practice they are equivalent. (i) The first way of
+putting the case is the following. What we call the
+"properties" of the chemical elements are very largely
+propositions about the compounds which they form
+with other elements under suitable conditions. E.g.,
+one of the "properties" of silver is that it combines
+under certain conditions with chlorine to give a com-
+E

@@ -1,0 +1,39 @@
+MECHANISM AND ITS ALTERNATIVES 45
+of Pure Mechanism is (a) a single kind of stuff, all of
+AvTTose~payts afe~exactly alike except for differences of
+position and motion ; {d) a single fundamental kind of
+change, viz., change of position. Imposed on this
+there may of course be changes of a higher order, e.g:,
+changes of velocity, of acceleration, and so on ; (c)
+a single elementary causal law, according to which
+particles influence each other by pairs ; and (d) a single
+and simple principle of composition, according to which
+the behaviour of any aggregate of particles, or the
+influence of any one aggregate on any other, follows
+in a uniform way from the mutual influences of the
+constituent particles taken by pairs.
+A set of gravitating particles, on the classical theory
+of gravitation, is an almost perfect example of the ideal
+of Pure Mechanism. The single elementary law is the
+inverse-square law for any pair of particles. The single
+and simple principle of composition is the rule that the
+influence of any set of particles on a single particle is
+the vector-sum of the influences that each would exert
+taken by itself. An electronic theory of matter departs
+to some extent from this ideal. In the first place, it
+has to assume at present that there are two ultimately
+different kinds of particle, viz., protons and electrons.
+Secondly, the laws of electro-magnetics cannot, so far
+as we know, be reduced to central forces. Thirdly,
+gravitational phenomena do not at present fall within
+the scheme ; and so it is necessary to ascribe masses as
+well as charges to the ultimate particles, and to intro-
+duce other elementary forces beside those of electro-
+magnetics.
+On a purely mechanical theory all the apparently \
+different kinds of matter would be made of the same >
+stuff. They would differ only in the number, arrange-
+ment and movements of their constituent particles.
+And their apparently different kinds of behaviour would
+not be ultimately different. For they would all be
+deducible by a single simple principle of composition

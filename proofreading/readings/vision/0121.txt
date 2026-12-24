@@ -1,0 +1,41 @@
+BODY AND MIND
+I05
+"Non-conservative Systems". A conservative system
+might therefore be defined as one whose total energy is
+redistributed, but not altered in amount, by changes
+that happen within it. Of course a given system might
+be conservative for some kinds of change and not for
+others.
+So far we have merely defined a "Conservative
+System"
+, and admitted that there are systems which,
+for some kinds of change at any rate, answer approxi-
+mately to our definition. We can now state the.
+Principle of the Conservation of Energy in terms of
+the conceptions just defined. The principle asserts
+that every material system is either itself conservative,
+or, if not, is part of a larger material system which is
+conservative. We may take it that there is good
+inductive evidence for this proposition.
+The next thing to consider is the experiments on the
+human body. These tend to prove that a living body,
+with the air that it breathes and the food that it eats,
+forms a conservative system to a high degree of approxi-
+mation. We can measure the chemical energy of the
+food given to a man, and that which enters his body
+in the form of Oxygen breathed in. We can also,
+with suitable apparatus, collect, measure and analyse
+the air breathed out, and thus find its chemical energy.
+Similarly, we can find the energy given out in bodily
+movement, in heat, and in excretion. It is alleged
+that, on the average, whatever the man may do, the
+energy of his bodily movements is exactly accounted
+for by the energy given to him in the form of food
+and of Oxygen. If you take the energy put in in food
+and Oxygen, and subtract the energy given out in
+waste-products, the balance is almost exactly equal to
+the energy put out in bodily movements. Such slight
+differences as are found are as often on one side as on
+the other, and are therefore probably due to unavoid-
+able experimental errors. I do not propose to criticise
+the interpretation of these experiments in detail, be-

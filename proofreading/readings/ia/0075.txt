@@ -1,0 +1,39 @@
+MECHANISM AND ITS ALTERNATIVES 6i
+propose now to consider in greater detail the emergent
+and the mechanistic types of theory.
+Emergent Theories. Put in abstract terms the emergent
+theory asserts that there are certain wholes, composed
+(say) of constituents A, B, and C in a relation R to
+each other ; that all wholes composed of constituents of
+the same kind as A, B, and C in relations of the same
+kind as R have certain characteristic properties ; that
+A, B, and C are capable of occurring in other kinds of
+complex where the relation is not of the same kind as
+R ; and that the characteristic properties of the whole
+R(A, B, C) cannot, even in theory, be deduced from the
+most complete knowledge of the properties of A, B, and
+G in isolation or in other wholes which are not of the
+form R(A, B, C). The mechanistic theory rejects the
+last clause of this assertion.
+Let us now consider the question in detail. If we
+want to explain the behaviour of any whole in terms of
+its structure and components we always need two inde-
+pendent kinds of information, {a) We need to know
+how the parts would behave separately. And ib) we
+need to know the law or laws according to which the
+behaviour of the separate parts is compounded when
+they are acting together in any proportion and arrange-
+ment. Now it is extremely important to notice that
+these two bits of information are quite independent of
+each other in every case. Let us consider, e.g.^ the
+simplest possible case. We know that a certain tap,
+when running by itself, will put so many cubic centi-
+metres of water into a tank in a minute. We know
+that a certain other tap, when running by itself, will
+put so many cubic centimetres of water into this tank in
+the same time. It does not follow logically from these
+two bits of information that, when the two taps are
+turned on together, the sum of these two numbers of
+cubic centimetres will be added to the contents of the
+tank every minute. This might not happen for two
+reasons. In the first place, it is quite likely that, if the
