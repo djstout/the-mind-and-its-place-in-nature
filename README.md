@@ -35,7 +35,7 @@ the first edition from a scan, so you can read it comfortably on a phone or e-re
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/the-mind-and-its-place-in-nature/releases/latest/download/The.Mind.and.Its.Place.in.Nature.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: every page number in the index is a link. |
-| [**PDF**](https://github.com/djstout/the-mind-and-its-place-in-nature/releases/latest/download/The.Mind.and.Its.Place.in.Nature.pdf) | For a computer, or for printing: 627 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/the-mind-and-its-place-in-nature/releases/latest/download/The.Mind.and.Its.Place.in.Nature.pdf) | For a computer, or for printing: 628 pages at 6 × 9 inches, with every link working. |
 
 ### The original book
 

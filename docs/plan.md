@@ -55,4 +55,4 @@ Archive's hOCR and Apple Vision of the scan and the two witnesses), voted.
 - Italics from the slant (HIGH 1.12, LOW 1.04 for this scan), with *i.e.*, *e.g.* and the lowercase variables
   italic throughout.
 - The index: 675 entries, 885 page links; index_check's 16 misses are entries the page treats in other words.
-- EPUB: epubcheck clean, check_epub no leftovers. PDF: 627 pages.
+- EPUB: epubcheck clean, check_epub no leftovers. PDF: 628 pages.
