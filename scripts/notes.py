@@ -96,8 +96,10 @@ def stray_openers(para):
 
 
 def printed_style(s):
-    """As the book sets them: ellipses spaced (". . .", after a sentence ". . . .")."""
-    s = re.sub(r"(?<=\w)\.\.\.\.", ". . . .", s)
+    """As the book sets them: ellipses spaced (". . .", and four dots set off from the word, "before . . . . as";
+    after the two sentences they end, "to light. . . . Nothing", a full stop and three)."""
+    s = re.sub(r"(?<=\w) ?\.\.\.\.", " . . . .", s)
+    s = s.replace("to light . . . .", "to light. . . .").replace("Mr Squeers . . . .", "Mr Squeers. . . .")
     s = re.sub(r"“\s?\.\.\.\s?", "“. . . ", s)
     s = re.sub(r"\s?\.\.\.(?=\S)(?![”’.])", " . . . ", s)
     s = re.sub(r"\s?\.\.\.", " . . .", s)

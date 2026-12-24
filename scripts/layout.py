@@ -97,7 +97,7 @@ def heading_structure():
     for p, n, k in CHAPTERS:
         lines = pages[p].splitlines()
         out.append((p, 0, k, [] if p == 17 else [f"## Chapter {n}: " + " ".join(x.strip() for x in lines[1:k])]))
-    halves = [(15, 16, None, "## Chapter I: Introduction. General Remarks on Method. Pluralism and Monism")]
+    halves = [(15, 16, None, "## Chapter I: Introduction — General Remarks on Method — Pluralism and Monism")]
     halves += [(h, p, letter, f"# Section {letter}: {title}") for h, p, letter, title in SECTIONS]
     for half, p, letter, head in halves:
         if letter:

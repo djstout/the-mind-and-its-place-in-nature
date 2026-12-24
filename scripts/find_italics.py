@@ -187,6 +187,22 @@ def journals(text):
     return "\n".join(out)
 
 
+def whole_italic(text, pattern, wrap):
+    """Set each match of pattern (which may hold stray asterisks) in italic by wrap, unless it stands within a longer
+    italic span: then it only loses its stray asterisks, keeping the span's opening or closing one."""
+    out = []
+    for line in text.split("\n"):
+        def one(m):
+            inner = m.group().replace("*", "")
+            inside = line[:m.start()].replace("**", "").count("*") % 2
+            odd = m.group().count("*") % 2
+            if inside:
+                return inner + "*" if odd else inner
+            return "*" + inner if odd else wrap(inner)
+        out.append(re.sub(pattern, one, line))
+    return "\n".join(out)
+
+
 # pages whose text the layout moved (none here)
 MOVED = {}
 
@@ -305,16 +321,23 @@ def main():
         assert len(re.findall(pat, text)) == 1, old
         text = re.sub(pat, lambda m: new, text)
     text = re.sub(r"\*([a-z])\*\.\*([a-z])\*\.", r"*\1.\2.*", text)     # e.g., i.e.: one italic run
-    # the book sets i.e. and e.g. in italic throughout, as one run: the slant catches them only in part
-    text = re.sub(r"\*?\b([iIeE])\*?\.\*?([eg])\*?\.\*?(?!\w)", r"*\1.\2.*", text)
-    # a lowercase letter that is a variable, with its primes and subscripts (e₁, e′ₘ, π₂, p₁₂, e″_{E1}), is italic
-    # in the book; the slant finds it only now and then
-    text = re.sub(r"\*?(?<![\w*])([a-zπψθ])\*?((?:[′″]|\*)*)((?:[₀-₉ₙₘ₊]|_\{[^}*]*\*?\}|\*)+|(?<=[′″]))",
-                  lambda m: "*" + m.group(1) + "*" + m.group(2).replace("*", "") + m.group(3).replace("*", ""), text)
-    # and so is a lone t (a moment of time), which the slant now and then misses or runs on into the next word
+    # the book sets i.e. and e.g. in italic throughout, as one run (the slant catches them only in part); a lowercase
+    # letter that is a variable, with its primes and subscripts (e₁, e′ₘ, π₂, p₁₂, e″_{E1}), is italic too, and so is a
+    # lone t (a moment of time). Neither is touched within a longer italic span.
+    text = whole_italic(text, r"(?<![\w*])\*?[iIeE]\*?\.\*?[eg]\*?\.\*?(?![\w])", lambda t: f"*{t}*")
+    text = whole_italic(text, r"(?<![\w*’])\*?[a-zπψθ]\*?(?:[′″]\*?)*(?:(?:[₀-₉ₙₘ₊]|_\{[^}*]*\})\*?)+(?![\w])|"
+                              r"(?<![\w*’])\*?[a-zπψθ]\*?(?:[′″]\*?)+(?![\w])",
+                        lambda t: f"*{t[0]}*{t[1:]}")
+    text = whole_italic(text, r"(?<=[ (])[stx](?=[ ,.;:)”])", lambda t: f"*{t}*")
     text = re.sub(r"\*([te])\. (We)\*", r"*\1*. \2", text)        # a variable that ends a sentence
-    text = re.sub(r"(?<=[ (])t(?=[ ,.;:)])", "*t*", text)
-    text = text.replace("*e″_{Em*}", "*e*″_{Em}")
+    text = text.replace("*e″_{Em*}", "*e*″_{Em}").replace("Bk. III: Proœm.)", "Bk. III: *Proœm.*)")
+    # variables the slant ran together (p. 448): each in italic, apart
+    text = text.replace("conditions *a, b*, c, etc.", "conditions *a*, *b*, *c*, etc.")
+    text = text.replace("along *ba, ba*′, and *ba*″", "along *ba*, *ba′*, and *ba″*")
+    text = text.replace("*bx, bx*′, and *bx*″", "*bx*, *bx′*, and *bx″*").replace("lines *ab, a′b, a″b*", "lines *ab*, *a′b*, *a″b*")
+    # the one footnote (p. 47), whose small type the slant does not score
+    text = text.replace("[^1]: (b) It might", "[^1]: (*b*) It might").replace("though certain things seem to have certain",
+                                                                           "though certain things *seem* to have certain")
     # the run-in headings set in bold (layout.BOLD_RUN_IN), each at the head of its paragraph
     from layout import BOLD_RUN_IN
     for h in BOLD_RUN_IN:

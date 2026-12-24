@@ -794,8 +794,7 @@ div.amulet p.a-feu { margin-left: 0; text-align: center; }
 div.amulet p.a-feu { margin-top: 0.2em; margin-bottom: 0.2em; }
 div.amulet p.a-cross { margin: 0.4em 0; text-align: center; }
 div.amulet p.a-cross.right { text-align: right; }
-div.amulet p.a-cross img { width: 2.6em;
-  height: auto; }
+div.amulet p.a-cross img { width: 2.6em; }
 div.amulet span.a-big { font-size: 1.2em; }
 div.amulet span.a-above { vertical-align: 0.5em; font-size: 0.85em; text-decoration: underline; }
 div.amulet span.a-lead {
@@ -939,14 +938,87 @@ aside.footnote span.note-prose {
   text-indent: 0;
 }
 
-/* Space, Time, and Deity */
-p.toc-volume {
+/* Thirty Years of Psychical Research: its deeper headings, formulas, tables of figures, the Contents' levels */
+h4.minor-heading {
+  font-size: 0.95em;
+  font-style: italic;
+  font-weight: normal;
+  text-align: left;
+  margin: 1em 0 0.4em 0;
+  page-break-after: avoid;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+h2.section-numeral {
+  font-size: 1.1em;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  color: #1b355c;
   text-align: center;
+  margin: 1.6em 0 0.7em 0;
+  page-break-after: avoid;
+}
+p.formula {
+  text-indent: 0;
+  text-align: center;
+  margin: 0.7em 0;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+p.label {
+  text-indent: 0;
+  font-style: italic;
+  margin: 1em 0 0.3em 0;
+  page-break-after: avoid;
+}
+p.attribution {
+  text-indent: 0;
+  text-align: right;
+  font-size: 0.92em;
+  margin: 0.2em 0 0.9em 0;
+}
+table.book-table td.num, table.book-table th.num {
+  text-align: right;
+}
+p.toc-book {
   text-indent: 0;
   font-variant: small-caps;
-  letter-spacing: 0.08em;
-  margin: 1.8em 0 0.2em 0;
+  letter-spacing: 0.04em;
+  margin: 0 0 0.4em 0;
 }
-span.toc-orig {
-  color: #6b6b6b;
+ul.toc-list li.toc-l3 {
+  margin-left: 1.2em;
+}
+ul.toc-list li.toc-l4 {
+  margin-left: 2.4em;
+  font-size: 0.95em;
+}
+ul.toc-list li.toc-l5 {
+  margin-left: 3.6em;
+  font-size: 0.92em;
+}
+.dedication-page p.dedication-text {
+  margin: 0.6em 1em;
+}
+.dedication-page p.dedication-name {
+  margin: 0.8em 0 0.2em 0;
+}
+
+/* The Mind and Its Place in Nature: the carboxyl group set within the line (p. 74), the bold run-in headings, the
+   verse epigraph of Section C */
+img.inline-figure {
+  height: 2.6em;
+  width: auto;
+  vertical-align: middle;
+}
+b.run-in-bold {
+  font-weight: bold;
+}
+.epigraph.verse p.epigraph-line {
+  margin: 0;
+  text-align: left;
+}
+.epigraph p.epigraph-text + p.epigraph-attr,
+.epigraph.verse p.epigraph-attr {
+  margin-top: 0.3em;
 }

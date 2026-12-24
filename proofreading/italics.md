@@ -293,7 +293,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 112 | animates |  |  |
 | 113 | are |  |  |
 | 114 | mean |  |  |
-| 114 | cadz ‘i qucEstio |  |  |
 | 114 | ipso facto |  |  |
 | 114 | direct |  |  |
 | 114 | either |  |  |
@@ -379,8 +378,8 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 143 | acts |  |  |
 | 143 | state |  |  |
 | 143 | act |  |  |
-| 144 | b |  |  |
-| 144 | within the two areas b ^ and b |  |  |
+| 144 | b | not found |  |
+| 144 | within the two areas b₁ and b | not found |  |
 | 145 | both |  |  |
 | 146 | e |  |  |
 | 146 | g |  |  |
@@ -845,7 +844,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 305 | never |  |  |
 | 306 | might |  |  |
 | 306 | be |  |  |
-| 307 | ż |  |  |
+| 307 | i |  |  |
 | 307 | e |  |  |
 | 307 | e |  |  |
 | 307 | g |  |  |
@@ -1351,11 +1350,10 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 474 | e |  |  |
 | 474 | be |  |  |
 | 474 | e |  |  |
-| 474 | ab, á ‘b, a |  |  |
-| 474 | b |  |  |
+| 474 | ab, a′b, a″b |  |  |
 | 474 | b |  |  |
 | 474 | e |  |  |
-| 474 | ba, bá |  |  |
+| 474 | ba, ba |  |  |
 | 474 | ba |  |  |
 | 474 | e |  |  |
 | 474 | g |  |  |
@@ -1575,8 +1573,8 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 538 | could |  |  |
 | 541 | proves |  |  |
 | 541 | assert |  |  |
-| 541 | i |  |  |
-| 541 | i |  |  |
+| 541 | h | not found |  |
+| 541 | h | not found |  |
 | 541 | hy |  |  |
 | 542 | other than |  |  |
 | 542 | p |  |  |
@@ -1713,7 +1711,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 603 | part |  |  |
 | 603 | h |  |  |
 | 603 | d |  |  |
-| 603 | ejs |  |  |
 | 603 | e |  |  |
 | 604 | E |  |  |
 | 604 | g |  |  |
@@ -1873,7 +1870,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 657 | e |  |  |
 | 657 | must |  |  |
 | 657 | some |  |  |
-| 658 | b |  |  |
+| 658 | b | not found |  |
 | 658 | E |  |  |
 | 658 | g |  |  |
 | 659 | might |  |  |
