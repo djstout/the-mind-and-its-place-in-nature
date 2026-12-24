@@ -79,7 +79,7 @@ PROOFREADING = [
           "past perceptual situation.\nThis memory-judgment has no more claim to infallibility"),   # tightly set lines
     (340, "usingthis as thebasis formemory-", "using this as the basis for memory-"),   # a tightly set line
     (418, "Iwill now show this indetail.", "I will now show this in detail."),   # a tightly set line
-    (527, "what we do\nknow to be false", "what we do\nnot know to be false"),   # misprint: "not" dropped                         # the running head, its page number read as iii
+    (527, "what we do\nknow to be false", "what we do\nnot know to be false"),   # misprint: "not" dropped
     # the carboxyl group, set as a small formula within the line (figure 11, an inline image)
     (90, "in the grouping\nis known to give a compound\nOH", "in the grouping {inline 11} is known to give a compound\n\n"),
 ]

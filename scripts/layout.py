@@ -1,40 +1,34 @@
-"""Lay out the settled text: headings, paragraphs, small type, verse and each page's notes.
+"""Lay out the settled text: headings, paragraphs, epigraphs, figures and each page's note.
 
 Every line of proofreading/reconciled.md (with the corrections of scripts/proofreading.py, via scripts/text.py) has the
 box and type size of the printed line it came from (proofreading/geometry.tsv, written by scripts/reconcile.py).
 
-The book sets its body at a line pitch of about 62 pixels, its quotations, verse and notes in a smaller type at about
-50–55. The readings' type size is noisy (a body line can read anywhere from 43 to 52), so the pitch decides, with the
-size only to break ties. So, page by page:
+The book sets its body at a line pitch of about 62 pixels and its one footnote in a smaller type. Page by page:
 
-  headings    from STRUCTURE (below): every heading, subtitle, epigraph and signature, each checked on the scan
-  notes       the run of small type at the foot of the page, from the first of its lines that begins with a figure
-  small       small type within the text: a quotation, or verse (a run whose lines are set in and mostly stop short)
+  headings    from CHAPTERS, SECTIONS and SOURCES (below): every chapter heading, Section half-title, epigraph and
+              signature, each checked on the scan; the bold run-in headings (BOLD_RUN_IN) are set bold by
+              find_italics.py
+  notes       the run of small type at the foot of the page
+  figures     placed at their lines (in heading_structure), the text broken around them
   paragraphs  begin where a line is set in from the left edge (fitted per page: the scan is skewed), or after a line
               that ends a sentence well short of the right edge
-  marks       the printer's gathering marks at the foot of a page (B, C2…) are dropped
-
-Some passages the readings could not follow (the numbered verses of the Gita, the list of essays in Appendix XII) are
-set by hand from the scan in proofreading/hand.md and stand in for those lines.
+  marks       the printer's gathering marks at the foot of a page (B, C, 2 U) are dropped
 
 Lines are joined into paragraphs; a word broken at a line end is joined, keeping the hyphen only if the book never
 prints the word unbroken. A paragraph that runs on from the page before starts with "+ ".
 
 Output: proofreading/text.md (one block to a line, `<!-- Page N -->` between pages):
 
-  # Foreword by the Author                    a piece of the front matter
-  ## Chapter I: The Rational and …            a chapter (## Appendix I: … an appendix)
-  {subtitle} Creature-Feeling                 the line set under a chapter's title
-  {epigraph} text                             an epigraph, one line to a block
-  ### 1. The Element of Awefulness            a section heading within a chapter
+  # Preface                                   the Preface
+  # Section A: Alternative Theories …         a Section's half-title, its title from the Contents
+  ## Chapter I: Introduction — …              a chapter
+  ### Introductory Remarks                    a Section's introduction
+  {epigraph} text                             an epigraph in prose; {epigraph-line} one line of one in verse
+  {source} (Dickens, Nicholas Nickleby)       the epigraph's attribution
+  {figure 3}                                  a figure set as a display ({inline 11} one set within a line)
   text…                                       a paragraph ("+ text…" continues the paragraph before)
-  > text…                                     a quotation in small type ("> + " continues one)
-  | line                                      a line of verse (consecutive lines are one stanza)
-  {verse 7} text                              a numbered verse of the Gita, set with a hanging figure
-  {break}                                     a section break (* * *)
-  {signature} J. W. H.                        a signature or date line, set to the right
+  {signature} C. D. Broad.                    a signature or date line, set to the right
   [n] text…                                   a note at the foot of the page, n its mark as read
-  [+] text…                                   the end of a note carried on from the page before
 """
 import csv
 import re

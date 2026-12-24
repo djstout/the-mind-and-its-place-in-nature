@@ -331,11 +331,11 @@ def main():
     text = whole_italic(text, r"(?<=[ (])[stx](?=[ ,.;:)”])", lambda t: f"*{t}*")
     text = re.sub(r"\*([te])\. (We)\*", r"*\1*. \2", text)        # a variable that ends a sentence
     text = text.replace("*e″_{Em*}", "*e*″_{Em}").replace("Bk. III: Proœm.)", "Bk. III: *Proœm.*)")
-    # variables the slant ran together (p. 448): each in italic, apart
+    # variables the slant ran together (pp. 50, 448): each in italic, apart
     text = text.replace("conditions *a, b*, c, etc.", "conditions *a*, *b*, *c*, etc.")
     text = text.replace("along *ba, ba*′, and *ba*″", "along *ba*, *ba′*, and *ba″*")
     text = text.replace("*bx, bx*′, and *bx*″", "*bx*, *bx′*, and *bx″*").replace("lines *ab, a′b, a″b*", "lines *ab*, *a′b*, *a″b*")
-    # the one footnote (p. 47), whose small type the slant does not score
+    # the one footnote (p. 49), whose small type the slant does not score
     text = text.replace("[^1]: (b) It might", "[^1]: (*b*) It might").replace("though certain things seem to have certain",
                                                                            "though certain things *seem* to have certain")
     # the run-in headings set in bold (layout.BOLD_RUN_IN), each at the head of its paragraph

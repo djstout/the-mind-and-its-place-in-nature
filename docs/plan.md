@@ -43,3 +43,16 @@ and, unusually for a Cambridge philosopher, the evidence of psychical research t
 
 The free pipeline of AGENTS.md, with Alexander's scripts as the template (one volume). Six readings of each page (the
 Archive's hOCR and Apple Vision of the scan and the two witnesses), voted.
+
+## Done (24 Dec 2026)
+
+- Read, voted and settled: 677 pages; every open passage decided on the scan (scripts/settled.py), the index pages
+  typed from the scan.
+- The corrections in scripts/proofreading.py: subscripts and primes (*e*₁, *π*₂, *a*′*b*, B₁’s), the four tightly set
+  lines, the Section C motto, *cadit quæstio*, and the two misprints (p. 434 *non-casual*, p. 501 the dropped *not*).
+- Laid out: 14 chapters, 5 Sections with their mottoes and Introductory Remarks, 29 bold run-in headings, the one
+  footnote (p. 49), 10 figures and the inline carboxyl group (p. 74).
+- Italics from the slant (HIGH 1.12, LOW 1.04 for this scan), with *i.e.*, *e.g.* and the lowercase variables
+  italic throughout.
+- The index: 675 entries, 885 page links; index_check's 16 misses are entries the page treats in other words.
+- EPUB: epubcheck clean, check_epub no leftovers. PDF: 627 pages.
